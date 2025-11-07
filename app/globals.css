@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+body {
+  font-feature-settings: "ss04";
+}
+
+.glass {
+  @apply rounded-3xl border border-slate-200/80 bg-white/70 shadow-lg backdrop-blur dark:border-slate-800/60 dark:bg-slate-900/60;
+}
+
+.card-grid {
+  @apply grid gap-6 md:grid-cols-2 xl:grid-cols-3;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-slate-300 dark:bg-slate-700;
+}
+
+::-webkit-scrollbar-track {
+  @apply rounded-full bg-slate-100 dark:bg-slate-900;
+}
